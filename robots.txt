@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://macro-arena-wing-b-t11-calculadora-de-roi-mul.pages.dev/sitemap.xml
